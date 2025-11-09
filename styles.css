@@ -1,0 +1,31 @@
+body {
+    background-color: #b0c4de; /* สี LightSteelBlue */
+}
+
+section {
+    padding-top: 60px; 
+}
+
+/* === รูปโปรไฟล์เป็นวงกลมจริง ๆ === */
+.profile-pic {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;        /* ป้องกันรูปบิดเบี้ยว */
+    border: 5px solid #eee;
+    border-radius: 50%;       /* ✅ ทำให้เป็นวงกลมจริง */
+    display: block;
+}
+
+/* === ปรับขนาดรูป @ ในอีเมลให้เท่าขนาดตัวอักษร === */
+.at-symbol {
+    height: 0.8em;              /* ✅ ให้เท่าขนาดฟอนต์ */
+    width: auto;
+    vertical-align: middle;   /* จัดให้อยู่กึ่งกลางบรรทัด */
+    margin: 0 2px;            /* ระยะห่างซ้ายขวาเล็กน้อย */
+}
+
+/* CSS สำหรับ Active Link บน Navbar */
+.navbar-nav .nav-link.active {
+    font-weight: bold;
+    color: #fff !important;
+}
